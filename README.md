@@ -54,7 +54,7 @@ Total deals tracked: **10**
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
 | 2026-11-25 | Trade The Pool: 15% Off, Applied Automatically | 15% off | 2026-11-30 23:59 | Black Friday | [View Deal](https://propfirmdiscount.com/deals/trade-the-pool/trade-the-pool-black-friday-15-off-applied-automatically/) |
-| 2026-10-28 | Trade The Pool: Stocktober Sale 20% Off All Accounts | 20% off | Limited time | — | [View Deal](https://propfirmdiscount.com/deals/trade-the-pool/trade-the-pool-stocktober-sale-20-off/) |
+| 2026-10-28 | Trade The Pool: Stocktober Sale 20% Off All Accounts | 20% off | Ended | — | [View Deal](https://propfirmdiscount.com/deals/trade-the-pool/trade-the-pool-stocktober-sale-20-off/) |
 | 2026-09-02 | Trade The Pool: Labor Day Promo: 15% Off All Evaluation Accounts | 15% off | Ended | Labor Day | [View Deal](https://propfirmdiscount.com/deals/trade-the-pool/trade-the-pool-labor-day-15-off-all-accounts/) |
 | 2026-07-24 | Trade The Pool: Upgraded $60K and $120K Flex Accounts for Standard Challenge Pricing | Account Upgrade | Ended | — | [View Deal](https://propfirmdiscount.com/deals/trade-the-pool/trade-the-pool-flex-account-upgrade/) |
 | 2026-07-21 | Trade The Pool: 48-Hour Deal: $60K and $120K Buying Power Flex Accounts | Power Bonus | Ended | — | [View Deal](https://propfirmdiscount.com/deals/trade-the-pool/trade-the-pool-48-hour-flex-account-promotion/) |
