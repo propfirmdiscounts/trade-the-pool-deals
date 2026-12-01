@@ -1,6 +1,6 @@
 # Trade The Pool Discount Code, Deals History & Dataset
 
-As of November 2026, the verified Trade The Pool discount code is WWS4GW — 10% OFF, which can be applied on the checkout page anytime. The newest is "15% Off, Applied Automatically".
+As of December 2026, the verified Trade The Pool discount code is WWS4GW — 10% OFF, which can be applied on the checkout page anytime. The newest is "15% Off, Applied Automatically".
 
 > Trade The Pool is a brand developed by Five Percent Online Ltd. the company that operates The5ers.com, a well-known and highly reputed online prop firm established in 2016.
 > Our experience derived from years of specializing in the funding-traders arena. Our team is made of senior active traders, with first-hand self-experience. Living through all aspects of being a trader is what inspires us to build the best rewarding trading environment. This approach has positioned The5ers.com as a leader and most innovative company in the funding-traders online prop trading industry.
@@ -12,7 +12,7 @@ As of November 2026, the verified Trade The Pool discount code is WWS4GW — 10%
 - Discount: 10% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
 - Valid: Standing code — no published expiry date
 - Last deal published: 2026-11-25
-- Trustpilot: [4.5/5 (1020 reviews)](https://www.trustpilot.com/review/tradethepool.com)
+- Trustpilot: [4.5/5 (1032 reviews)](https://www.trustpilot.com/review/tradethepool.com)
 - GitHub repository: [Trade The Pool Discount Code & Deals History Repository](https://github.com/propfirmdiscounts/trade-the-pool-deals)
 - Activate: [Activate Trade The Pool Discount Code](https://propfirmdiscount.com/go/tradethepool)
 - Firm page: [Trade The Pool Page on PropFirmDiscount](https://propfirmdiscount.com/prop-firm/trade-the-pool/)
