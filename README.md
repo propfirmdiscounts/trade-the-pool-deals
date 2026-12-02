@@ -22,7 +22,7 @@ As of December 2026, the verified Trade The Pool discount code is WWS4GW — 10%
 ## Latest Trade The Pool deal: 15% Off, Applied Automatically
 
 - Published: 2026-11-25
-- Offer ends: 2026-11-30 23:59
+- Offer ends: 2026-11-30 23:59 (ended)
 - Offer: 15% off
 - Event: Black Friday
 - Scope: Checkout Purchases
@@ -41,7 +41,7 @@ No. It is a standing code — there is no start date and no end date. Promotiona
 
 **How much is the current Trade The Pool deal?**
 
-**15% Off, Applied Automatically** — published 2026-11-25. Offer ends: 2026-11-30 23:59. The offer is 15% off.
+**15% Off, Applied Automatically** — published 2026-11-25. Offer ends: 2026-11-30 23:59 (ended). The offer is 15% off.
 
 ---
 
@@ -53,7 +53,7 @@ Total deals tracked: **10**
 
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
-| 2026-11-25 | Trade The Pool: 15% Off, Applied Automatically | 15% off | 2026-11-30 23:59 | Black Friday | [View Deal](https://propfirmdiscount.com/deals/trade-the-pool/trade-the-pool-black-friday-15-off-applied-automatically/) |
+| 2026-11-25 | Trade The Pool: 15% Off, Applied Automatically | 15% off | 2026-11-30 23:59 (ended) | Black Friday | [View Deal](https://propfirmdiscount.com/deals/trade-the-pool/trade-the-pool-black-friday-15-off-applied-automatically/) |
 | 2026-10-28 | Trade The Pool: Stocktober Sale 20% Off All Accounts | 20% off | Ended | — | [View Deal](https://propfirmdiscount.com/deals/trade-the-pool/trade-the-pool-stocktober-sale-20-off/) |
 | 2026-09-02 | Trade The Pool: Labor Day Promo: 15% Off All Evaluation Accounts | 15% off | Ended | Labor Day | [View Deal](https://propfirmdiscount.com/deals/trade-the-pool/trade-the-pool-labor-day-15-off-all-accounts/) |
 | 2026-07-24 | Trade The Pool: Upgraded $60K and $120K Flex Accounts for Standard Challenge Pricing | Account Upgrade | Ended | — | [View Deal](https://propfirmdiscount.com/deals/trade-the-pool/trade-the-pool-flex-account-upgrade/) |
