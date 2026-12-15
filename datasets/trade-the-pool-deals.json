@@ -1,5 +1,25 @@
 [
   {
+    "deal_id": 13839,
+    "title": "Christmas Buying Power Upgrade",
+    "offer_type": "deal",
+    "discount_value": null,
+    "scope": [
+      "$50K And $100K Accounts"
+    ],
+    "date_published": "2026-12-14",
+    "date_exp": "Limited time",
+    "event": "Christmas",
+    "last_verified": "2026-12-14",
+    "post_url": "https://propfirmdiscount.com/deals/trade-the-pool/trade-the-pool-christmas-buying-power-upgrade/",
+    "prop_firm": "Trade The Pool",
+    "prop_firm_slug": "trade-the-pool",
+    "standing_code": "WWS4GW",
+    "standing_discount": "10%",
+    "activation_link": "https://propfirmdiscount.com/go/tradethepool",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/trade-the-pool/"
+  },
+  {
     "deal_id": 13476,
     "title": "15% Off, Applied Automatically",
     "offer_type": "deal",

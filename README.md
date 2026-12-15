@@ -1,6 +1,6 @@
 # Trade The Pool Discount Code, Deals History & Dataset
 
-As of December 2026, the verified Trade The Pool discount code is WWS4GW — 10% OFF, which can be applied on the checkout page anytime. The newest is "15% Off, Applied Automatically".
+As of December 2026, the verified Trade The Pool discount code is WWS4GW — 10% OFF, which can be applied on the checkout page anytime. The newest is "Christmas Buying Power Upgrade".
 
 > Trade The Pool is a brand developed by Five Percent Online Ltd. the company that operates The5ers.com, a well-known and highly reputed online prop firm established in 2016.
 > Our experience derived from years of specializing in the funding-traders arena. Our team is made of senior active traders, with first-hand self-experience. Living through all aspects of being a trader is what inspires us to build the best rewarding trading environment. This approach has positioned The5ers.com as a leader and most innovative company in the funding-traders online prop trading industry.
@@ -11,23 +11,23 @@ As of December 2026, the verified Trade The Pool discount code is WWS4GW — 10%
 - Code: WWS4GW
 - Discount: 10% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
 - Valid: Standing code — no published expiry date
-- Last deal published: 2026-11-25
-- Trustpilot: [4.5/5 (1064 reviews)](https://www.trustpilot.com/review/tradethepool.com)
+- Last deal published: 2026-12-14
+- Trustpilot: [4.5/5 (1077 reviews)](https://www.trustpilot.com/review/tradethepool.com)
 - GitHub repository: [Trade The Pool Discount Code & Deals History Repository](https://github.com/propfirmdiscounts/trade-the-pool-deals)
 - Activate: [Activate Trade The Pool Discount Code](https://propfirmdiscount.com/go/tradethepool)
 - Firm page: [Trade The Pool Page on PropFirmDiscount](https://propfirmdiscount.com/prop-firm/trade-the-pool/)
 - Full dataset: [All Prop Firm Discount Codes Dataset](https://github.com/propfirmdiscounts/prop-firm-discount-codes)
 - Code record: [Trade The Pool API Record](https://propfirmdiscount.com/api/prop-firm-codes/)
 
-## Latest Trade The Pool deal: 15% Off, Applied Automatically
+## Latest Trade The Pool deal: Christmas Buying Power Upgrade
 
-- Published: 2026-11-25
-- Offer ends: 2026-11-30 23:59 (ended)
-- Offer: 15% off
-- Event: Black Friday
-- Scope: Checkout Purchases
+- Published: 2026-12-14
+- Offer ends: Limited time
+- Offer: N/A
+- Event: Christmas
+- Scope: $50K And $100K Accounts
 - Code: this deal carries its own limited-time campaign code, shown on the deal page below
-- Deal page: [Trade The Pool Deal Page](https://propfirmdiscount.com/deals/trade-the-pool/trade-the-pool-black-friday-15-off-applied-automatically/)
+- Deal page: [Trade The Pool Deal Page](https://propfirmdiscount.com/deals/trade-the-pool/trade-the-pool-christmas-buying-power-upgrade/)
 
 ## Trade The Pool Discount Code & Deals History FAQ
 
@@ -41,18 +41,19 @@ No. It is a standing code — there is no start date and no end date. Promotiona
 
 **How much is the current Trade The Pool deal?**
 
-**15% Off, Applied Automatically** — published 2026-11-25. Offer ends: 2026-11-30 23:59 (ended). The offer is 15% off.
+**Christmas Buying Power Upgrade** — published 2026-12-14. Offer ends: Limited time. The offer is N/A.
 
 ---
 
 ## Trade The Pool Deals History
 
-Total deals tracked: **10**
+Total deals tracked: **11**
 
-### 2026 (8 deals)
+### 2026 (9 deals)
 
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
+| 2026-12-14 | Trade The Pool: Christmas Buying Power Upgrade | N/A | Limited time | Christmas | [View Deal](https://propfirmdiscount.com/deals/trade-the-pool/trade-the-pool-christmas-buying-power-upgrade/) |
 | 2026-11-25 | Trade The Pool: 15% Off, Applied Automatically | 15% off | 2026-11-30 23:59 (ended) | Black Friday | [View Deal](https://propfirmdiscount.com/deals/trade-the-pool/trade-the-pool-black-friday-15-off-applied-automatically/) |
 | 2026-10-28 | Trade The Pool: Stocktober Sale 20% Off All Accounts | 20% off | Ended | — | [View Deal](https://propfirmdiscount.com/deals/trade-the-pool/trade-the-pool-stocktober-sale-20-off/) |
 | 2026-09-02 | Trade The Pool: Labor Day Promo: 15% Off All Evaluation Accounts | 15% off | Ended | Labor Day | [View Deal](https://propfirmdiscount.com/deals/trade-the-pool/trade-the-pool-labor-day-15-off-all-accounts/) |
