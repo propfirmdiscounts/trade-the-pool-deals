@@ -22,7 +22,7 @@ As of December 2026, the verified Trade The Pool discount code is WWS4GW — 10%
 ## Latest Trade The Pool deal: Christmas Buying Power Upgrade
 
 - Published: 2026-12-14
-- Offer ends: Limited time
+- Offer ends: Ended
 - Offer: Same Price
 - Event: Christmas
 - Scope: $50K And $100K Accounts
@@ -41,7 +41,7 @@ No. It is a standing code — there is no start date and no end date. Promotiona
 
 **How much is the current Trade The Pool deal?**
 
-**Christmas Buying Power Upgrade** — published 2026-12-14. Offer ends: Limited time. The offer is Same Price.
+**Christmas Buying Power Upgrade** — published 2026-12-14. Offer ends: Ended. The offer is Same Price.
 
 ---
 
@@ -53,7 +53,7 @@ Total deals tracked: **11**
 
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
-| 2026-12-14 | Trade The Pool: Christmas Buying Power Upgrade | Same Price | Limited time | Christmas | [View Deal](https://propfirmdiscount.com/deals/trade-the-pool/trade-the-pool-christmas-buying-power-upgrade/) |
+| 2026-12-14 | Trade The Pool: Christmas Buying Power Upgrade | Same Price | Ended | Christmas | [View Deal](https://propfirmdiscount.com/deals/trade-the-pool/trade-the-pool-christmas-buying-power-upgrade/) |
 | 2026-11-25 | Trade The Pool: 15% Off, Applied Automatically | 15% off | 2026-11-30 23:59 (ended) | Black Friday | [View Deal](https://propfirmdiscount.com/deals/trade-the-pool/trade-the-pool-black-friday-15-off-applied-automatically/) |
 | 2026-10-28 | Trade The Pool: Stocktober Sale 20% Off All Accounts | 20% off | Ended | — | [View Deal](https://propfirmdiscount.com/deals/trade-the-pool/trade-the-pool-stocktober-sale-20-off/) |
 | 2026-09-02 | Trade The Pool: Labor Day Promo: 15% Off All Evaluation Accounts | 15% off | Ended | Labor Day | [View Deal](https://propfirmdiscount.com/deals/trade-the-pool/trade-the-pool-labor-day-15-off-all-accounts/) |
